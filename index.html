@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Глосарій термінів у сфері водного транспорту України — Міністерство з відновлення, інфраструктури та транспорту України">
+<meta name="theme-color" content="#0c2340">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("glossary_theme")||"brand"}catch(e){document.documentElement.dataset.theme="brand"}</script>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚓</text></svg>">
+<title>Департамент МВВТ — Глосарій термінів водного транспорту України</title>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+:root{--navy:#0c2340;--deep:#071629;--gold:#c59b27;--bg:#f1f5f9;--card:#fff;--text:#0f172a;--muted:#64748b;--bd:#e2e8f0;--focus:#0f3d6e}
+html{font-size:calc(clamp(15px,13px + .4vw,18px) * var(--fs,1));scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--text)}
+.bar{background:linear-gradient(90deg,#071629,#0c2340 55%,#12355b);border-bottom:3px solid var(--gold)}
+.hero{background:radial-gradient(1200px 400px at 85% -10%,#1d4f86 0,transparent 60%),linear-gradient(135deg,#071629,#0c2340);position:relative;overflow:hidden}
+.wave{position:absolute;inset:auto 0 0 0;height:80px;opacity:.18}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;box-shadow:0 1px 2px rgba(12,35,64,.04)}
+.lift{transition:transform .2s cubic-bezier(.22,1,.36,1),box-shadow .2s,border-color .2s}
+.lift:hover{transform:translateY(-3px);border-color:#0f3d6e;box-shadow:0 12px 24px -12px rgba(12,35,64,.25)}
+.sec-card.on{border-color:var(--gold);box-shadow:0 0 0 2px rgba(197,155,39,.45)}
+.alpha-btn.on{background:#0c2340;color:#fff;border-color:#0c2340}
+mark{background:#fde68a;border-radius:3px;padding:0 2px}
+:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+#themeGroup [aria-pressed=true]{background:#c59b27!important;color:#071629!important}
+
+/* Тема: light */
+[data-theme=light]{--bg:#f8fafc;--bd:#d9e2ec}
+[data-theme=light] :is(#siteHeader,.hero),[data-theme=light] :is(#siteHeader,.hero) .text-white{color:#0c2340!important}
+[data-theme=light] #siteHeader{background:#fff}
+[data-theme=light] .hero{background:linear-gradient(135deg,#e6eef8,#fff)}
+[data-theme=light] :is(#siteHeader,.hero) [class*="bg-white/"]{background:rgba(12,35,64,.07)!important}
+[data-theme=light] :is(#siteHeader,.hero) [class*="border-white/"]{border-color:rgba(12,35,64,.22)!important}
+[data-theme=light] :is(#siteHeader,.hero) [class*="text-sky-"]{color:#475569!important}
+[data-theme=light] :is(#siteHeader,.hero) [class*="text-[#f3d06b]"]{color:#8a6a10!important}
+[data-theme=light] #siteHeader [class*="bg-[#071629]"]{background:#eef3f9!important}
+[data-theme=light] #siteHeader [class*="bg-[#14375f]"]{background:#e6eef8!important}
+[data-theme=light] #siteFooter{background:#fff!important;color:#334155!important}
+
+/* Тема: dark (контрастна) */
+[data-theme=dark]{color-scheme:dark;--bg:#000;--card:#0a0a0a;--text:#fff;--muted:#d1d5db;--bd:#6b7280;--focus:#ffd400}
+[data-theme=dark] :is(#siteHeader,.hero){background:#000!important;color:#fff}
+[data-theme=dark] #siteHeader{border-bottom-color:#ffd400}
+[data-theme=dark] #siteHeader :is([class*="bg-[#071629]"],[class*="bg-[#14375f]"]){background:#000!important}
+[data-theme=dark] :is(#siteHeader,.hero) [class*="border-white/"]{border-color:#fff!important}
+[data-theme=dark] [class*="text-sky-"]{color:#e5e7eb!important}
+[data-theme=dark] #siteFooter{background:#000!important;color:#fff!important;border-top-color:#ffd400}
+[data-theme=dark] .bg-white{background:var(--card)!important}
+[data-theme=dark] :is([class*="bg-slate-50"],[class*="bg-slate-100"],[class*="bg-sky-50"]){background:#111!important;border-color:#555!important}
+[data-theme=dark] [class*="text-slate-"]{color:#e5e7eb!important}
+[data-theme=dark] :is([class*="text-[#0c2340]"],[class*="text-[#0f3d6e]"]){color:#ffd400!important}
+[data-theme=dark] [class*="bg-[#0c2340]"]{background:#ffd400!important;color:#000!important}
+[data-theme=dark] :is([class*="border-slate-"],.border-b,.border-t){border-color:#444!important}
+[data-theme=dark] .divide-y>*{border-color:#333!important}
+[data-theme=dark] :is(input,select){background:#000!important;color:#fff!important;border-color:#9ca3af!important}
+[data-theme=dark] tr.row:hover{background:#161616!important}
+[data-theme=dark] mark{background:#ffd400;color:#000}
+[data-theme=dark] .alpha-btn.on{background:#ffd400;color:#000;border-color:#ffd400}
+
+@media print{header,.hero,#secCards,#search,footer,#upBtn,#moreBtn,#analytics,#cardsContainer,th:last-child,td:last-child{display:none!important}#listContainer{display:block!important;border:0}}
+</style>
+</head>
+<body class="min-h-screen flex flex-col pb-12">
+<a href="#searchBox" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 bg-white text-[#0c2340] font-bold px-3 py-2 rounded">До пошуку</a>
+
+<header id="siteHeader" class="bar text-white sticky top-0 z-40">
+ <div class="bg-[#071629] border-b border-white/10">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 py-1.5 flex items-center justify-between gap-3 text-[0.6875rem] sm:text-xs">
+   <span class="min-w-0 font-semibold leading-tight text-[#f3d06b]">Міністерство з відновлення, інфраструктури та транспорту України</span>
+   <span class="shrink-0 flex items-center gap-2 text-sky-100 tabular-nums" role="timer" aria-label="Київський час">
+    <span id="kyivDate" class="hidden sm:inline"></span><b id="kyivTime">--:--:--</b><span class="text-sky-300">Київ</span>
+   </span>
+  </div>
+ </div>
+ <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+  <a href="#top" class="flex items-center gap-3 min-w-0">
+   <div class="w-10 h-10 rounded-lg bg-[#14375f] border border-[#c59b27]/70 grid place-items-center text-lg">⚓</div>
+   <div class="min-w-0">
+    <div class="text-[0.625rem] uppercase tracking-widest font-semibold text-[#f3d06b] flex gap-2">
+     <span>Термінологічний реєстр</span>
+     <span id="syncStatus" class="normal-case tracking-normal text-sky-200 truncate">Завантаження JSON…</span>
+    </div>
+    <div class="text-sm sm:text-base font-bold truncate">Глосарій термінів — МВВТ України</div>
+   </div>
+  </a>
+  <div class="flex flex-wrap items-center gap-2 text-xs font-semibold">
+   <span id="themeGroup" class="inline-flex rounded-lg border border-white/20 overflow-hidden" role="group" aria-label="Тема оформлення">
+    <button data-theme-set="brand" class="px-2.5 py-2 bg-white/10 hover:bg-white/20" title="Міністерська">🏛</button>
+    <button data-theme-set="light" class="px-2.5 py-2 bg-white/10 hover:bg-white/20" title="Світла">☀</button>
+    <button data-theme-set="dark" class="px-2.5 py-2 bg-white/10 hover:bg-white/20" title="Темна контрастна">◐</button>
+   </span>
+   <span class="inline-flex rounded-lg border border-white/20 overflow-hidden" role="group" aria-label="Розмір шрифту">
+    <button id="fsDown" class="px-2.5 py-2 bg-white/10 hover:bg-white/20" aria-label="Зменшити шрифт">A−</button>
+    <button id="fsReset" class="px-2.5 py-2 bg-white/5 hover:bg-white/20 tabular-nums min-w-[3.2rem]" title="Скинути розмір">100%</button>
+    <button id="fsUp" class="px-2.5 py-2 bg-white/10 hover:bg-white/20 text-sm" aria-label="Збільшити шрифт">A+</button>
+   </span>
+   <button id="viewModeBtn" class="px-3 py-2 rounded-lg bg-white/10 hover:bg-white/20 border border-white/20">Вигляд: Таблиця</button>
+   <button id="exportBtn" class="px-3 py-2 rounded-lg bg-[#c59b27] text-[#071629] hover:bg-[#d6ab32] font-bold">⤓ Експорт</button>
+  </div>
+ </div>
+</header>
+
+<section id="top" class="hero text-white">
+ <div class="max-w-7xl mx-auto px-4 sm:px-6 py-10 sm:py-12 grid lg:grid-cols-5 gap-8 items-center relative z-10">
+  <div class="lg:col-span-3">
+   <span class="inline-block text-[0.6875rem] uppercase tracking-widest font-bold text-[#f3d06b] border border-[#c59b27]/50 rounded-full px-3 py-1">Київ • 2026 • станом на 31.08.2026</span>
+   <h1 class="mt-4 text-3xl sm:text-4xl font-extrabold leading-tight">Глосарій термінів у сфері водного транспорту України</h1>
+   <p class="mt-3 text-sky-100/90 text-sm sm:text-base max-w-2xl">Уніфікована галузева термінологія національного законодавства та міжнародних інструментів (IMO, CESNI, DC, UNECE, ILO) у сфері морського та внутрішнього водного транспорту.</p>
+   <div class="mt-5 flex flex-wrap gap-3">
+    <a href="#search" class="px-5 py-2.5 rounded-lg bg-[#c59b27] hover:bg-[#d6ab32] text-[#071629] font-bold text-sm">Знайти термін</a>
+    <button id="aboutBtn" class="px-5 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 border border-white/25 font-semibold text-sm">Передмова та скорочення</button>
+   </div>
+  </div>
+  <div class="lg:col-span-2 grid grid-cols-2 gap-3">
+   <div class="rounded-xl bg-white/10 border border-white/15 p-4">
+    <div class="text-[0.6875rem] uppercase tracking-wider text-sky-200">Термінів у базі</div>
+    <div id="kpiTotal" class="text-3xl font-extrabold tabular-nums">0</div>
+   </div>
+   <div class="rounded-xl bg-white/10 border border-white/15 p-4">
+    <div class="text-[0.6875rem] uppercase tracking-wider text-sky-200">У вибірці</div>
+    <div id="kpiFiltered" class="text-3xl font-extrabold tabular-nums text-[#f3d06b]">0</div>
+   </div>
+   <div class="rounded-xl bg-white/10 border border-white/15 p-4">
+    <div class="text-[0.6875rem] uppercase tracking-wider text-sky-200">Розділів</div>
+    <div id="kpiSections" class="text-3xl font-extrabold tabular-nums">12</div>
+   </div>
+   <div class="rounded-xl bg-white/10 border border-white/15 p-4">
+    <div class="text-[0.6875rem] uppercase tracking-wider text-sky-200">Закріплено</div>
+    <div id="kpiPinned" class="text-3xl font-extrabold tabular-nums">0</div>
+   </div>
+  </div>
+ </div>
+ <svg class="wave" viewBox="0 0 1200 90" preserveAspectRatio="none"><path fill="var(--bg)" d="M0 50 C200 10 400 90 600 50 S1000 10 1200 50 V90 H0Z"/></svg>
+</section>
+
+<main class="max-w-7xl w-full mx-auto px-4 sm:px-6 py-8 space-y-7 flex-1">
+ <div id="errorBanner" class="hidden rounded-xl border border-rose-300 bg-rose-50 px-4 py-3 text-sm text-rose-900 font-medium"></div>
+
+ <section aria-label="Розділи глосарію">
+  <div class="flex items-end justify-between mb-3">
+   <div>
+    <h2 class="text-lg font-extrabold text-[#0c2340]">Розділи глосарію</h2>
+    <p class="text-xs text-slate-500">Натисніть на розділ для миттєвої фільтрації термінів</p>
+   </div>
+  </div>
+  <div id="secCards" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3"></div>
+ </section>
+
+ <details id="analytics" class="card p-4">
+  <summary class="cursor-pointer select-none text-sm font-bold text-[#0c2340]">📊 Аналітика: розподіл термінів за розділами та джерелами НПА</summary>
+  <div class="grid md:grid-cols-2 gap-6 mt-4 pt-4 border-t border-slate-200">
+   <div>
+    <h3 class="font-bold text-[#0c2340] text-xs uppercase tracking-wider mb-3">Кількість термінів за розділами</h3>
+    <div id="secChart" class="space-y-2 text-xs"></div>
+   </div>
+   <div>
+    <h3 class="font-bold text-[#0c2340] text-xs uppercase tracking-wider mb-3">ТОП-10 джерел нормативної бази (у вибірці)</h3>
+    <div id="srcChart" class="space-y-2 text-xs"></div>
+   </div>
+  </div>
+ </details>
+
+ <section id="search" class="card p-4 sm:p-5 space-y-3">
+  <div class="grid md:grid-cols-12 gap-3">
+   <div class="md:col-span-6">
+    <label for="searchBox" class="block text-[0.6875rem] font-bold uppercase tracking-wider text-slate-600 mb-1">Пошук терміна або визначення <kbd class="ml-1 px-1.5 rounded border text-[0.625rem] text-slate-500">/</kbd></label>
+    <input id="searchBox" type="search" placeholder="Код (1.73), назва терміна, визначення або джерело (КТМУ, ВКУ, ЗУ «Про ВВТ»)…" class="w-full rounded-lg border border-slate-300 px-3 py-2.5 text-sm">
+   </div>
+   <div class="md:col-span-3">
+    <label for="sectionSelect" class="block text-[0.6875rem] font-bold uppercase tracking-wider text-slate-600 mb-1">Розділ</label>
+    <select id="sectionSelect" class="w-full rounded-lg border border-slate-300 px-3 py-2.5 text-sm bg-white"><option value="">Усі розділи</option></select>
+   </div>
+   <div class="md:col-span-3">
+    <label for="sortSelect" class="block text-[0.6875rem] font-bold uppercase tracking-wider text-slate-600 mb-1">Сортування</label>
+    <select id="sortSelect" class="w-full rounded-lg border border-slate-300 px-3 py-2.5 text-sm bg-white">
+     <option value="code">За кодом (1.1 → 12.x)</option>
+     <option value="az">За алфавітом (А → Я)</option>
+     <option value="za">За алфавітом (Я → А)</option>
+    </select>
+   </div>
+  </div>
+
+  <div>
+   <div class="text-[0.6875rem] font-bold uppercase tracking-wider text-slate-600 mb-1.5">Алфавітний покажчик</div>
+   <div id="alphabetBar" class="flex flex-wrap gap-1"></div>
+  </div>
+
+  <div class="flex flex-wrap items-center justify-between gap-2 text-xs pt-2 border-t border-slate-200">
+   <label class="inline-flex items-center gap-2 font-semibold text-slate-700 cursor-pointer">
+    <input id="onlyPinnedCheckbox" type="checkbox" class="rounded border-slate-300"> Лише закріплені
+   </label>
+   <span id="resultInfo" class="text-slate-500" aria-live="polite"></span>
+   <span class="flex gap-4">
+    <button id="shareBtn" class="font-bold text-[#0f3d6e] hover:underline">🔗 Поділитися вибіркою</button>
+    <button id="clearFiltersBtn" class="font-bold text-[#0f3d6e] hover:underline">Скинути фільтри</button>
+   </span>
+  </div>
+ </section>
+
+ <section id="listContainer" class="card overflow-hidden">
+  <div class="overflow-x-auto">
+   <table class="w-full text-left border-collapse">
+    <thead>
+     <tr class="bg-[#0c2340] text-white text-xs uppercase tracking-wider">
+      <th class="py-3 px-4 w-24">№ з/п</th>
+      <th class="py-3 px-4 w-64">Назва терміну</th>
+      <th class="py-3 px-4">Визначення</th>
+      <th class="py-3 px-4 w-56">Джерело</th>
+      <th class="py-3 px-4 w-28 text-right">Дії</th>
+     </tr>
+    </thead>
+    <tbody id="termsTbody" class="divide-y divide-slate-200 text-sm"></tbody>
+   </table>
+  </div>
+ </section>
+
+ <section id="cardsContainer" class="hidden grid-cols-1 md:grid-cols-2 gap-4"></section>
+
+ <div class="text-center">
+  <button id="moreBtn" class="hidden px-6 py-2.5 rounded-lg bg-[#0c2340] text-white text-sm font-bold hover:bg-[#14375f]">Показати ще</button>
+ </div>
+</main>
+
+<footer id="siteFooter" class="fixed bottom-0 inset-x-0 z-40 bg-[#0c2340] text-slate-200 text-[0.6875rem] sm:text-xs border-t-2 border-[#c59b27]">
+ <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2 text-center leading-snug">© 2026 Усі права захищено. Міністерство з відновлення, інфраструктури та транспорту України | Департамент морського та внутрішнього водного транспорту</div>
+</footer>
+
+<button id="upBtn" class="fixed bottom-16 right-5 w-11 h-11 rounded-full bg-[#0c2340] text-white shadow-lg hidden z-30 font-bold" aria-label="Нагору">↑</button>
+<div id="toast" class="fixed bottom-16 left-1/2 -translate-x-1/2 bg-slate-900 text-white text-xs px-4 py-2 rounded-lg opacity-0 pointer-events-none transition z-50"></div>
+
+<!-- Модальне вікно: Експорт -->
+<div id="exportModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/60 p-4" role="dialog" aria-modal="true">
+ <div class="bg-white rounded-xl max-w-md w-full p-6 shadow-2xl space-y-4">
+  <div class="flex justify-between items-center">
+   <h2 class="font-bold text-[#0c2340]">Експорт глосарію</h2>
+   <button id="expClose" class="text-2xl leading-none text-slate-500" aria-label="Закрити">&times;</button>
+  </div>
+  <fieldset class="space-y-1.5 text-sm">
+   <legend class="text-[0.6875rem] font-bold uppercase tracking-wider text-slate-600 mb-1">Що експортувати</legend>
+   <label class="flex gap-2"><input type="radio" name="scope" value="filtered" checked> Поточна вибірка (<span data-n="filtered">0</span>)</label>
+   <label class="flex gap-2"><input type="radio" name="scope" value="all"> Увесь глосарій (<span data-n="all">0</span>)</label>
+   <label class="flex gap-2"><input type="radio" name="scope" value="pinned"> Закріплені терміни (<span data-n="pinned">0</span>)</label>
+  </fieldset>
+  <div class="grid grid-cols-2 gap-2 text-sm font-bold">
+   <button data-fmt="csv" class="px-4 py-2.5 rounded-lg bg-[#0c2340] text-white hover:bg-[#14375f]">📊 CSV / Excel</button>
+   <button data-fmt="json" class="px-4 py-2.5 rounded-lg border border-slate-300 hover:bg-slate-50">📦 JSON</button>
+   <button data-fmt="print" class="col-span-2 px-4 py-2.5 rounded-lg border border-slate-300 hover:bg-slate-50">🖨 Друк / Зберегти в PDF</button>
+  </div>
+ </div>
+</div>
+
+<!-- Модальне вікно: Передмова -->
+<div id="aboutModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/60 p-4" role="dialog" aria-modal="true">
+ <div class="bg-white rounded-xl max-w-2xl w-full p-6 shadow-2xl max-h-[90vh] overflow-y-auto space-y-4">
+  <div class="flex justify-between items-center border-b pb-3">
+   <h2 class="font-bold text-[#0c2340]">Передмова та умовні скорочення</h2>
+   <button id="aboutClose" class="text-2xl leading-none text-slate-500" aria-label="Закрити">&times;</button>
+  </div>
+  <div class="text-sm text-slate-700 leading-relaxed space-y-3">
+   <p><strong>Глосарій термінів у сфері водного транспорту України</strong> розроблений вперше та містить терміни й визначення, що застосовуються у сфері морського та внутрішнього водного транспорту України, а також у чинних міжнародних інструментах — конвенціях, угодах, кодексах, керівництвах і рекомендаціях міжнародних організацій, учасницею яких є Україна, станом на <strong>31.08.2026 року</strong>.</p>
+   <p><strong>Мета розробки:</strong> уніфікація галузевої термінології задля упорядкування визначень та запобігання різночитанням під час підготовки та застосування законів України, постанов Кабінету Міністрів України, правил, положень, регламентів та інших нормативно-правових актів.</p>
+   <p>Розробка відповідає вимогам Кодексу з імплементації інструментів ІМО та заходу 60 Операційного плану реалізації у 2025–2027 роках Національної транспортної стратегії України на період до 2030 року.</p>
+   <div class="bg-slate-50 p-3 rounded-lg border border-slate-200 text-xs space-y-1">
+    <div class="font-bold text-[#0c2340] uppercase mb-1">Основні умовні скорочення:</div>
+    <div><b>IMO</b> — Міжнародна морська організація • <b>CESNI</b> — Європейський комітет стандартів внутрішнього судноплавства</div>
+    <div><b>DC</b> — Дунайська Комісія • <b>UNECE</b> — Європейська економічна комісія ООН • <b>ILO</b> — Міжнародна організація праці</div>
+    <div><b>АС</b> — Адміністрація судноплавства • <b>РСУ</b> — Регістр судноплавства України • <b>КТМУ</b> — Кодекс торговельного мореплавства України</div>
+   </div>
+   <p class="text-xs text-slate-500">Розроблено та підтримується Сектором аналітичного забезпечення та конвенційних зобов’язань Міністерства з відновлення, інфраструктури та транспорту України, тел. +380 44 351 48 26.</p>
+  </div>
+ </div>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+const PAGE_SIZE = 50;
+const UKR_ALPHABET = ["А","Б","В","Г","Ґ","Д","Е","Є","Ж","З","И","І","Ї","Й","К","Л","М","Н","О","П","Р","С","Т","У","Ф","Х","Ц","Ч","Ш","Щ","Ю","Я"];
+
+const SECTIONS_META = {
+  1:  { icon: "⚖️", title: "Державна політика та контроль" },
+  2:  { icon: "🛠️", title: "Класифікація, конструювання та будування суден" },
+  3:  { icon: "⚙️", title: "Технічна експлуатація суден та обладнання" },
+  4:  { icon: "🧭", title: "Судноплавство" },
+  5:  { icon: "🚢", title: "Вантажні та пасажирські перевезення" },
+  6:  { icon: "👨‍✈️", title: "Екіпаж судна" },
+  7:  { icon: "⚓", title: "Портова діяльність" },
+  8:  { icon: "🗺️", title: "Навігаційно-гідрографічне забезпечення" },
+  9:  { icon: "🛟", title: "Пошукові, рятувальні та водолазні роботи" },
+  10: { icon: "🌊", title: "Захист навколишнього середовища" },
+  11: { icon: "🏗️", title: "Судноплавні гідротехнічні споруди та роботи" },
+  12: { icon: "🌐", title: "Міжнародні організації та інструменти" }
+};
+
+let allTerms = [];
+let filteredTerms = [];
+let visibleCount = PAGE_SIZE;
+let viewMode = "table";
+let activeLetter = "";
+let pinnedSet = new Set(JSON.parse(localStorage.getItem("glossary_pinned") || "[]"));
+
+function toast(msg) {
+  const el = $("toast");
+  el.textContent = msg;
+  el.classList.remove("opacity-0");
+  clearTimeout(el._t);
+  el._t = setTimeout(() => el.classList.add("opacity-0"), 2200);
+}
+
+function escapeHtml(s) {
+  return String(s || "").replace(/[&<>"']/g, m => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[m]));
+}
+
+function highlight(text, query) {
+  const safe = escapeHtml(text);
+  if (!query) return safe;
+  const escapedQ = query.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  return safe.replace(new RegExp(`(${escapedQ})`, "gi"), "<mark>$1</mark>");
+}
+
+function compareCodes(a, b) {
+  const pa = String(a || "999").split(".").map(Number);
+  const pb = String(b || "999").split(".").map(Number);
+  for (let i = 0; i < Math.max(pa.length, pb.length); i++) {
+    const diff = (pa[i] || 0) - (pb[i] || 0);
+    if (diff !== 0) return diff;
+  }
+  return 0;
+}
+
+// Київський годинник
+function updateClock() {
+  const now = new Date();
+  $("kyivTime").textContent = now.toLocaleTimeString("uk-UA", { timeZone: "Europe/Kyiv" });
+  $("kyivDate").textContent = now.toLocaleDateString("uk-UA", { timeZone: "Europe/Kyiv", day: "2-digit", month: "2-digit", year: "numeric" });
+}
+setInterval(updateClock, 1000);
+updateClock();
+
+// Теми та шрифт
+function applyTheme(t) {
+  document.documentElement.dataset.theme = t;
+  localStorage.setItem("glossary_theme", t);
+  document.querySelectorAll("[data-theme-set]").forEach(btn => {
+    btn.setAttribute("aria-pressed", btn.dataset.themeSet === t ? "true" : "false");
+  });
+}
+document.querySelectorAll("[data-theme-set]").forEach(btn => btn.onclick = () => applyTheme(btn.dataset.themeSet));
+applyTheme(document.documentElement.dataset.theme || "brand");
+
+let fontScale = parseFloat(localStorage.getItem("glossary_fs") || "1");
+function setFontScale(val) {
+  fontScale = Math.min(1.3, Math.max(0.85, Math.round(val * 100) / 100));
+  document.documentElement.style.setProperty("--fs", fontScale);
+  localStorage.setItem("glossary_fs", fontScale);
+  $("fsReset").textContent = Math.round(fontScale * 100) + "%";
+}
+setFontScale(fontScale);
+$("fsDown").onclick = () => setFontScale(fontScale - 0.05);
+$("fsUp").onclick = () => setFontScale(fontScale + 0.05);
+$("fsReset").onclick = () => setFontScale(1);
+
+// Побудова алфавіту та розділів
+function buildControls() {
+  const alphaBar = $("alphabetBar");
+  const allBtn = document.createElement("button");
+  allBtn.textContent = "Усі";
+  allBtn.className = "alpha-btn on px-2.5 py-1 rounded border border-slate-300 text-xs font-bold hover:bg-slate-100";
+  allBtn.onclick = () => { activeLetter = ""; updateAlphaUI(); applyFilters(); };
+  alphaBar.appendChild(allBtn);
+
+  UKR_ALPHABET.forEach(letter => {
+    const b = document.createElement("button");
+    b.textContent = letter;
+    b.dataset.letter = letter;
+    b.className = "alpha-btn w-7 h-7 rounded border border-slate-300 text-xs font-bold hover:bg-slate-100";
+    b.onclick = () => { activeLetter = activeLetter === letter ? "" : letter; updateAlphaUI(); applyFilters(); };
+    alphaBar.appendChild(b);
+  });
+
+  const secSelect = $("sectionSelect");
+  Object.entries(SECTIONS_META).forEach(([num, info]) => {
+    const opt = document.createElement("option");
+    opt.value = num;
+    opt.textContent = `${num}. ${info.title}`;
+    secSelect.appendChild(opt);
+  });
+}
+
+function updateAlphaUI() {
+  document.querySelectorAll(".alpha-btn").forEach(b => {
+    const isMatch = (!activeLetter && !b.dataset.letter) || (b.dataset.letter === activeLetter);
+    b.classList.toggle("on", isMatch);
+  });
+}
+
+function renderSectionCards() {
+  const counts = {};
+  allTerms.forEach(t => { counts[t.section_number] = (counts[t.section_number] || 0) + 1; });
+  const activeSec = $("sectionSelect").value;
+  const container = $("secCards");
+  container.innerHTML = "";
+
+  Object.entries(SECTIONS_META).forEach(([num, info]) => {
+    const count = counts[num] || 0;
+    const isOn = activeSec === num;
+    const card = document.createElement("button");
+    card.type = "button";
+    card.className = `card lift sec-card text-left p-3.5 flex flex-col justify-between ${isOn ? "on" : ""}`;
+    card.innerHTML = `
+      <div class="flex items-center justify-between gap-2">
+        <span class="text-xl">${info.icon}</span>
+        <span class="text-xs font-extrabold px-2 py-0.5 rounded-full bg-slate-100 text-[#0c2340] tabular-nums">${count}</span>
+      </div>
+      <div class="mt-2">
+        <div class="text-[0.65rem] font-bold uppercase tracking-wider text-slate-400">Розділ ${num}</div>
+        <div class="text-xs font-bold text-[#0c2340] leading-snug line-clamp-2">${info.title}</div>
+      </div>`;
+    card.onclick = () => {
+      $("sectionSelect").value = isOn ? "" : num;
+      applyFilters();
+    };
+    container.appendChild(card);
+  });
+}
+
+function renderAnalytics() {
+  const secCounts = {};
+  const srcCounts = {};
+  filteredTerms.forEach(t => {
+    secCounts[t.section_number] = (secCounts[t.section_number] || 0) + 1;
+    const s = (t.npa_source || "Без джерела").split(",")[0].trim();
+    srcCounts[s] = (srcCounts[s] || 0) + 1;
+  });
+
+  const maxSec = Math.max(1, ...Object.values(secCounts));
+  $("secChart").innerHTML = Object.entries(SECTIONS_META).map(([num, info]) => {
+    const val = secCounts[num] || 0;
+    const pct = Math.round((val / maxSec) * 100);
+    return `<div>
+      <div class="flex justify-between mb-0.5"><span class="truncate pr-2 font-medium">${num}. ${info.title}</span><b class="tabular-nums">${val}</b></div>
+      <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden"><div class="h-full bg-[#0c2340]" style="width:${pct}%"></div></div>
+    </div>`;
+  }).join("");
+
+  const topSrc = Object.entries(srcCounts).sort((a, b) => b[1] - a[1]).slice(0, 10);
+  const maxSrc = Math.max(1, ...(topSrc.map(x => x[1])));
+  $("srcChart").innerHTML = topSrc.map(([name, val]) => {
+    const pct = Math.round((val / maxSrc) * 100);
+    return `<div>
+      <div class="flex justify-between mb-0.5"><span class="truncate pr-2 font-medium" title="${escapeHtml(name)}">${escapeHtml(name)}</span><b class="tabular-nums">${val}</b></div>
+      <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden"><div class="h-full bg-[#c59b27]" style="width:${pct}%"></div></div>
+    </div>`;
+  }).join("");
+}
+
+function togglePin(key) {
+  if (pinnedSet.has(key)) pinnedSet.delete(key);
+  else pinnedSet.add(key);
+  localStorage.setItem("glossary_pinned", JSON.stringify([...pinnedSet]));
+  $("kpiPinned").textContent = pinnedSet.size;
+  renderResults();
+}
+
+function copyTerm(idx) {
+  const t = filteredTerms[idx];
+  if (!t) return;
+  const text = `${t.term_name} — ${t.definition} (Джерело: ${t.npa_source})`;
+  navigator.clipboard.writeText(text).then(() => toast("Термін скопійовано в буфер обміну"));
+}
+
+function applyFilters() {
+  const q = $("searchBox").value.trim().toLowerCase();
+  const sec = $("sectionSelect").value;
+  const sort = $("sortSelect").value;
+  const onlyPinned = $("onlyPinnedCheckbox").checked;
+
+  filteredTerms = allTerms.filter(t => {
+    const pinKey = `${t.code}_${t.term_name}`;
+    if (onlyPinned && !pinnedSet.has(pinKey)) return false;
+    if (sec && String(t.section_number) !== sec) return false;
+    if (activeLetter && t.first_letter !== activeLetter) return false;
+    if (q) {
+      const hay = `${t.code} ${t.term_name} ${t.definition} ${t.npa_source}`.toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+
+  if (sort === "code") filteredTerms.sort((a, b) => compareCodes(a.code, b.code));
+  else if (sort === "az") filteredTerms.sort((a, b) => a.term_name.localeCompare(b.term_name, "uk"));
+  else if (sort === "za") filteredTerms.sort((a, b) => b.term_name.localeCompare(a.term_name, "uk"));
+
+  visibleCount = PAGE_SIZE;
+  $("kpiFiltered").textContent = filteredTerms.length;
+  $("resultInfo").textContent = `Знайдено: ${filteredTerms.length} із ${allTerms.length}`;
+  renderSectionCards();
+  renderAnalytics();
+  renderResults();
+}
+
+function renderResults() {
+  const q = $("searchBox").value.trim();
+  const slice = filteredTerms.slice(0, visibleCount);
+  const tbody = $("termsTbody");
+  const cards = $("cardsContainer");
+
+  if (!slice.length) {
+    tbody.innerHTML = `<tr><td colspan="5" class="py-10 text-center text-slate-500">За вашим запитом термінів не знайдено.</td></tr>`;
+    cards.innerHTML = `<div class="col-span-full card p-8 text-center text-slate-500">За вашим запитом термінів не знайдено.</div>`;
+    $("moreBtn").classList.add("hidden");
+    return;
+  }
+
+  tbody.innerHTML = slice.map((t, i) => {
+    const pinKey = `${t.code}_${t.term_name}`;
+    const isPinned = pinnedSet.has(pinKey);
+    return `<tr class="row hover:bg-slate-50/80 align-top">
+      <td class="py-3.5 px-4 font-mono text-xs font-bold text-[#0f3d6e] whitespace-nowrap">${escapeHtml(t.code)}</td>
+      <td class="py-3.5 px-4 font-bold text-[#0c2340]">${highlight(t.term_name, q)}</td>
+      <td class="py-3.5 px-4 text-slate-700 leading-relaxed">${highlight(t.definition, q)}</td>
+      <td class="py-3.5 px-4 text-xs text-slate-600">${highlight(t.npa_source, q)}</td>
+      <td class="py-3.5 px-4 text-right whitespace-nowrap space-x-1">
+        <button onclick="copyTerm(${i})" title="Копіювати термін" class="px-2 py-1 rounded border border-slate-200 hover:bg-slate-100 text-xs">📋</button>
+        <button onclick="togglePin('${escapeHtml(pinKey).replace(/'/g, "\\'")}')" title="Закріпити" class="px-2 py-1 rounded border ${isPinned ? "border-[#c59b27] bg-amber-50" : "border-slate-200 hover:bg-slate-100"} text-xs">${isPinned ? "📌" : "📍"}</button>
+      </td>
+    </tr>`;
+  }).join("");
+
+  cards.innerHTML = slice.map((t, i) => {
+    const pinKey = `${t.code}_${t.term_name}`;
+    const isPinned = pinnedSet.has(pinKey);
+    return `<article class="card lift p-5 flex flex-col justify-between space-y-3">
+      <div>
+        <div class="flex items-center justify-between gap-2 mb-1.5">
+          <span class="px-2 py-0.5 rounded bg-slate-100 font-mono text-xs font-bold text-[#0f3d6e]">№ ${escapeHtml(t.code)} • Розділ ${t.section_number}</span>
+          <div class="space-x-1">
+            <button onclick="copyTerm(${i})" class="px-2 py-0.5 rounded border border-slate-200 text-xs" title="Копіювати">📋</button>
+            <button onclick="togglePin('${escapeHtml(pinKey).replace(/'/g, "\\'")}')" class="px-2 py-0.5 rounded border ${isPinned ? "border-[#c59b27] bg-amber-50" : "border-slate-200"} text-xs">${isPinned ? "📌" : "📍"}</button>
+          </div>
+        </div>
+        <h3 class="text-base font-extrabold text-[#0c2340]">${highlight(t.term_name, q)}</h3>
+        <p class="mt-2 text-sm text-slate-700 leading-relaxed">${highlight(t.definition, q)}</p>
+      </div>
+      <div class="pt-2 border-t border-slate-100 text-xs text-slate-500"><strong>Джерело:</strong> ${highlight(t.npa_source, q)}</div>
+    </article>`;
+  }).join("");
+
+  $("moreBtn").classList.toggle("hidden", visibleCount >= filteredTerms.length);
+  $("moreBtn").textContent = `Показати ще (${filteredTerms.length - visibleCount})`;
+}
+
+// Події
+$("searchBox").oninput = applyFilters;
+$("sectionSelect").onchange = applyFilters;
+$("sortSelect").onchange = applyFilters;
+$("onlyPinnedCheckbox").onchange = applyFilters;
+$("moreBtn").onclick = () => { visibleCount += PAGE_SIZE; renderResults(); };
+
+$("clearFiltersBtn").onclick = () => {
+  $("searchBox").value = "";
+  $("sectionSelect").value = "";
+  $("sortSelect").value = "code";
+  $("onlyPinnedCheckbox").checked = false;
+  activeLetter = "";
+  updateAlphaUI();
+  applyFilters();
+};
+
+$("viewModeBtn").onclick = () => {
+  viewMode = viewMode === "table" ? "cards" : "table";
+  $("viewModeBtn").textContent = `Вигляд: ${viewMode === "table" ? "Таблиця" : "Картки"}`;
+  $("listContainer").classList.toggle("hidden", viewMode !== "table");
+  $("cardsContainer").classList.toggle("hidden", viewMode !== "cards");
+  $("cardsContainer").classList.toggle("grid", viewMode === "cards");
+};
+
+$("shareBtn").onclick = () => {
+  const url = new URL(location.href);
+  if ($("searchBox").value) url.searchParams.set("q", $("searchBox").value);
+  else url.searchParams.delete("q");
+  if ($("sectionSelect").value) url.searchParams.set("sec", $("sectionSelect").value);
+  else url.searchParams.delete("sec");
+  navigator.clipboard.writeText(url.toString()).then(() => toast("Посилання на вибірку скопійовано"));
+};
+
+// Модальні вікна
+$("aboutBtn").onclick = () => { $("aboutModal").classList.remove("hidden"); $("aboutModal").classList.add("flex"); };
+$("aboutClose").onclick = () => { $("aboutModal").classList.add("hidden"); $("aboutModal").classList.remove("flex"); };
+
+$("exportBtn").onclick = () => {
+  document.querySelector('[data-n="all"]').textContent = allTerms.length;
+  document.querySelector('[data-n="filtered"]').textContent = filteredTerms.length;
+  document.querySelector('[data-n="pinned"]').textContent = pinnedSet.size;
+  $("exportModal").classList.remove("hidden");
+  $("exportModal").classList.add("flex");
+};
+$("expClose").onclick = () => { $("exportModal").classList.add("hidden"); $("exportModal").classList.remove("flex"); };
+
+document.querySelectorAll("[data-fmt]").forEach(btn => {
+  btn.onclick = () => {
+    const scope = document.querySelector('input[name="scope"]:checked').value;
+    const rows = scope === "all" ? allTerms : scope === "pinned" ? allTerms.filter(t => pinnedSet.has(`${t.code}_${t.term_name}`)) : filteredTerms;
+    const fmt = btn.dataset.fmt;
+    if (fmt === "print") { $("expClose").click(); window.print(); return; }
+    if (fmt === "json") {
+      const blob = new Blob([JSON.stringify(rows, null, 2)], { type: "application/json" });
+      downloadBlob(blob, "glossary_export.json");
+    } else if (fmt === "csv") {
+      const header = ["№ з/п", "Розділ", "Назва терміну", "Визначення", "Джерело"];
+      const csvRows = [header.join(";")].concat(rows.map(r =>
+        [r.code, r.section_name, r.term_name, r.definition, r.npa_source]
+          .map(v => `"${String(v || "").replace(/"/g, '""')}"`).join(";")
+      ));
+      const blob = new Blob(["\uFEFF" + csvRows.join("\n")], { type: "text/csv;charset=utf-8;" });
+      downloadBlob(blob, "glossary_export.csv");
+    }
+    $("expClose").click();
+  };
+});
+
+function downloadBlob(blob, filename) {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = filename;
+  a.click();
+}
+
+// Гарячі клавіші та кнопка Вгору
+document.addEventListener("keydown", e => {
+  if (e.key === "/" && document.activeElement.tagName !== "INPUT") {
+    e.preventDefault();
+    $("searchBox").focus();
+  }
+});
+window.addEventListener("scroll", () => $("upBtn").classList.toggle("hidden", window.scrollY < 400));
+$("upBtn").onclick = () => window.scrollTo({ top: 0, behavior: "smooth" });
+
+// Ініціалізація
+async function init() {
+  buildControls();
+  const params = new URLSearchParams(location.search);
+  if (params.get("q")) $("searchBox").value = params.get("q");
+  if (params.get("sec")) $("sectionSelect").value = params.get("sec");
+
+  try {
+    const res = await fetch("./glossary_clean.json");
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    allTerms = await res.json();
+    $("kpiTotal").textContent = allTerms.length;
+    $("kpiPinned").textContent = pinnedSet.size;
+    $("syncStatus").textContent = `Актуально • ${allTerms.length} термінів`;
+    applyFilters();
+  } catch (err) {
+    $("syncStatus").textContent = "Помилка завантаження JSON";
+    $("errorBanner").textContent = "Не вдалося завантажити glossary_clean.json. Переконайтеся, що файл розміщено поруч із index.html на веб-сервері або GitHub Pages.";
+    $("errorBanner").classList.remove("hidden");
+  }
+}
+init();
+</script>
+</body>
+</html>
